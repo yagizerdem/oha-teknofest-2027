@@ -198,23 +198,17 @@ importers:
         specifier: ^7.0.2
         version: 7.0.2
 
+  apps/playground:
+    dependencies:
+      '@oha/mavlink':
+        specifier: workspace:*
+        version: link:../../packages/mavlink
+
   packages/mavlink:
     dependencies:
       node-mavlink:
         specifier: ^2.3.0
         version: 2.3.0(@types/node@26.6.12)(typescript@7.0.2)
-    devDependencies:
-      '@oha/tsconfig':
-        specifier: workspace:*
-        version: link:../tsconfig
-      '@types/node':
-        specifier: ^26.6.12
-        version: 26.6.12
-      typescript:
-        specifier: ^7.0.2
-        version: 7.0.2
-
-  packages/tsconfig: {}
 
 packages:
 

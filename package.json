@@ -1,5 +1,5 @@
 {
-  "name": "oha-teknofest-2027",
+  "name": "oha",
   "private": true,
   "type": "module",
   "packageManager": "pnpm@12.29.0",
@@ -13,7 +13,7 @@
   "scripts": {
     "build": "turbo run build",
     "dev": "turbo run dev",
-    "typecheck": "turbo run typecheck",
+    "typecheck": "tsc -p tsconfig.json",
     "lint": "turbo run lint",
     "test": "turbo run test",
     "clean": "turbo run clean && rm -rf node_modules .turbo"

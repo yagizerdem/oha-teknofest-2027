@@ -1,0 +1,13 @@
+{
+  "name": "@oha/mavlink",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "node-mavlink": "^2.3.0"
+  },
+  "exports": "./src/index.ts",
+  "devDependencies": {
+    "tsx": "^4.23.16"
+  }
+}

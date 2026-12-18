@@ -1,0 +1,41 @@
+x-copter: &copter
+  build:
+    context: docker/ardupilot
+    args:
+      ARDUPILOT_REF: Copter-4.7.3
+  image: oha/ardupilot-sitl:copter-4.7.3
+  restart: unless-stopped
+  environment: &copter-env
+    SITL_MODEL: "+"
+    SITL_SPEEDUP: "1"
+
+services:
+  copter-1:
+    <<: *copter
+    environment:
+      <<: *copter-env
+      SITL_SYSID: "1"
+      SITL_HOME: "-35.363261,149.165230,584,353"
+    ports:
+      - "5760:5760"
+      - "5762:5762"
+
+  copter-2:
+    <<: *copter
+    environment:
+      <<: *copter-env
+      SITL_SYSID: "2"
+      SITL_HOME: "-35.363261,149.165285,584,353"
+    ports:
+      - "5770:5760"
+      - "5772:5762"
+
+  copter-3:
+    <<: *copter
+    environment:
+      <<: *copter-env
+      SITL_SYSID: "3"
+      SITL_HOME: "-35.363261,149.165340,584,353"
+    ports:
+      - "5780:5760"
+      - "5782:5762"

@@ -1,0 +1,40 @@
+{
+  "skills": {
+    "ardupilot-direct": {
+      "commit": "7ad80c1d2d3878d18308aa028331d80053a8986c",
+      "computedHash": "da648ca7f8b889f0ac78387729abb64216bcf26c470e441e94bea9ff1026c023",
+      "skillPath": "skills/ardupilot-direct/SKILL.md",
+      "source": "pelageech/ardupilot-agent-toolkit",
+      "sourceType": "github"
+    },
+    "ardupilot-sitl": {
+      "commit": "7ad80c1d2d3878d18308aa028331d80053a8986c",
+      "computedHash": "d2f306f9ab8d1878931520560fc1b56e488d75ee7230bf26a827bdb91ae2d33c",
+      "skillPath": "skills/ardupilot-sitl/SKILL.md",
+      "source": "pelageech/ardupilot-agent-toolkit",
+      "sourceType": "github"
+    },
+    "flight-diagnostics": {
+      "commit": "7ad80c1d2d3878d18308aa028331d80053a8986c",
+      "computedHash": "de0dc9c7313dc54fb4b400c61951fdb701d8ae93701e1e87c97915a488550746",
+      "skillPath": "skills/flight-diagnostics/SKILL.md",
+      "source": "pelageech/ardupilot-agent-toolkit",
+      "sourceType": "github"
+    },
+    "git-commit": {
+      "commit": "b90a917abab5938d6769ccc57ac4d4ef5dfc1172",
+      "computedHash": "90716f49501831c6c0679509b295495021eae83923d6a39035ce7c2d9cd2e8f2",
+      "skillPath": "skills/git-commit/SKILL.md",
+      "source": "github/awesome-copilot",
+      "sourceType": "github"
+    },
+    "mission-planning": {
+      "commit": "7ad80c1d2d3878d18308aa028331d80053a8986c",
+      "computedHash": "1becdb3f2f0b3bd94f31babfc233f2ac845bd629e43eb1f4ebf89e9c28a5125f",
+      "skillPath": "skills/mission-planning/SKILL.md",
+      "source": "pelageech/ardupilot-agent-toolkit",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
